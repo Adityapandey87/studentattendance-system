@@ -1,0 +1,6 @@
+subject_code, subject_name               , credits, max_internal, max_external, max_total
+CS201       , Data Structures            ,       4,           30,           70,       100
+CS202       , Database Management Systems,       4,           30,           70,       100
+CS203       , Operating Systems          ,       3,           30,           70,       100
+MA201       , Discrete Mathematics       ,       4,           30,           70,       100
+EC201       , Digital Electronics        ,       3,           30,           70,       100

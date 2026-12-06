@@ -1,0 +1,11 @@
+student_id,student_name,department,section,semester,gender,mentor_name,total_classes_held,total_classes_attended,total_marks_obtained,total_max_marks,total_credits,total_weighted_points,backlogs,absent_exams,overall_attendance_pct,overall_percentage,sgpa,attendance_flag,result_status,overall_grade,overall_rank
+2025B0101025,Ayaan Pandey,CSE,A,3,Male,Prof. D. Agarwal,184,111,150,500,18,0,5,0,60.33,30.0,0.0,Below Threshold (<75%),Fail,F,93
+2025B0101085,Priya Verma,CSE,A,3,Male,Prof. D. Agarwal,184,114,303,500,18,119,0,0,61.96,60.6,6.61,Below Threshold (<75%),Pass,B+,68
+2025B0101005,Tanvi Verma,CSE,A,3,Male,Prof. M. Singh,184,115,317,500,18,122,0,0,62.5,63.4,6.78,Below Threshold (<75%),Pass,B+,59
+2025B0101065,Rohan Bansal,CSE,A,3,Female,Prof. A. Verma,184,117,257,500,18,103,0,0,63.59,51.4,5.72,Below Threshold (<75%),Pass,B,83
+2025B0101075,Pooja Sharma,ECE,A,3,Male,Prof. S. Gupta,184,118,253,500,18,102,0,0,64.13,50.6,5.67,Below Threshold (<75%),Pass,B,84
+2025B0101095,Yash Mishra,ECE,A,3,Female,Prof. R.K. Sharma,184,119,341,500,18,131,0,0,64.67,68.2,7.28,Below Threshold (<75%),Pass,B+,47
+2025B0101045,Vivaan Pandey,CSE,A,3,Male,Prof. D. Agarwal,184,120,439,500,18,166,0,0,65.22,87.8,9.22,Below Threshold (<75%),Pass,A+,11
+2025B0101035,Sai Pandey,ECE,A,3,Male,Prof. D. Agarwal,184,120,275,500,18,107,0,0,65.22,55.0,5.94,Below Threshold (<75%),Pass,B,78
+2025B0101055,Shruti Jain,ECE,A,3,Female,Prof. S. Gupta,184,122,202,500,18,48,2,0,66.3,40.4,2.67,Below Threshold (<75%),Fail,F,91
+2025B0101015,Vivaan Agarwal,ECE,A,3,Male,Prof. P. Mishra,184,133,374,500,18,145,0,0,72.28,74.8,8.06,Below Threshold (<75%),Pass,A,33

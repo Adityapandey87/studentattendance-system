@@ -1,0 +1,121 @@
+student_id,student_name,department,section,semester,gender,mentor_name,total_classes_held,total_classes_attended,total_marks_obtained,total_max_marks,total_credits,total_weighted_points,backlogs,absent_exams,overall_attendance_pct,overall_percentage,sgpa,attendance_flag,result_status,overall_grade,overall_rank
+2025B0101071,Pari Pandey,ECE,A,3,Female,Prof. M. Singh,184,152,468,500,18,177,0,0,82.61,93.6,9.83,Eligible (>=75%),Pass,O,1
+2025B0101118,Siddharth Gupta,IT,B,3,Male,Prof. R.K. Sharma,184,148,462,500,18,173,0,0,80.43,92.4,9.61,Eligible (>=75%),Pass,O,2
+2025B0101027,Pranav Gupta,ECE,A,3,Male,Prof. M. Singh,184,148,461,500,18,173,0,0,80.43,92.2,9.61,Eligible (>=75%),Pass,O,3
+2025B0101103,Priya Nair,ECE,A,3,Male,Prof. S. Gupta,184,164,460,500,18,176,0,0,89.13,92.0,9.78,Eligible (>=75%),Pass,O,4
+2025B0101009,Aditya Kumar,CSE,A,3,Female,Prof. M. Singh,184,162,456,500,18,173,0,0,88.04,91.2,9.61,Eligible (>=75%),Pass,O,5
+2025B0101086,Yash Garg,IT,B,3,Male,Prof. D. Agarwal,184,149,450,500,18,170,0,0,80.98,90.0,9.44,Eligible (>=75%),Pass,O,6
+2025B0101088,Ayaan Pandey,AIML,B,3,Female,Prof. P. Mishra,184,151,447,500,18,170,0,0,82.07,89.4,9.44,Eligible (>=75%),Pass,A+,7
+2025B0101092,Nikhil Kumar,AIML,B,3,Male,Prof. D. Agarwal,184,169,445,500,18,165,0,0,91.85,89.0,9.17,Eligible (>=75%),Pass,A+,8
+2025B0101112,Kartik Yadav,AIML,B,3,Male,Prof. S. Gupta,184,158,444,500,18,173,0,0,85.87,88.8,9.61,Eligible (>=75%),Pass,A+,9
+2025B0101051,Riya Nair,ECE,A,3,Female,Prof. P. Mishra,184,153,440,500,18,165,0,0,83.15,88.0,9.17,Eligible (>=75%),Pass,A+,10
+2025B0101045,Vivaan Pandey,CSE,A,3,Male,Prof. D. Agarwal,184,120,439,500,18,166,0,0,65.22,87.8,9.22,Below Threshold (<75%),Pass,A+,11
+2025B0101096,Myra Jain,AIML,B,3,Female,Prof. M. Singh,184,151,438,500,18,166,0,0,82.07,87.6,9.22,Eligible (>=75%),Pass,A+,12
+2025B0101040,Harsh Rastogi,AIML,B,3,Male,Prof. R.K. Sharma,184,151,431,500,18,165,0,0,82.07,86.2,9.17,Eligible (>=75%),Pass,A+,13
+2025B0101087,Kiara Chauhan,ECE,A,3,Male,Prof. R.K. Sharma,184,149,431,500,18,169,0,0,80.98,86.2,9.39,Eligible (>=75%),Pass,A+,13
+2025B0101050,Navya Singh,IT,B,3,Male,Prof. A. Verma,184,154,429,500,18,165,0,0,83.7,85.8,9.17,Eligible (>=75%),Pass,A+,14
+2025B0101006,Neha Pandey,IT,B,3,Female,Prof. M. Singh,184,159,423,500,18,162,0,0,86.41,84.6,9.0,Eligible (>=75%),Pass,A+,15
+2025B0101019,Avni Rastogi,ECE,A,3,Female,Prof. S. Gupta,184,145,416,500,18,162,0,0,78.8,83.2,9.0,Eligible (>=75%),Pass,A+,16
+2025B0101001,Megha Nair,CSE,A,3,Female,Prof. A. Verma,184,158,415,500,18,162,0,0,85.87,83.0,9.0,Eligible (>=75%),Pass,A+,17
+2025B0101002,Ayaan Jain,IT,B,3,Male,Prof. A. Verma,184,160,415,500,18,162,0,0,86.96,83.0,9.0,Eligible (>=75%),Pass,A+,17
+2025B0101023,Shruti Sharma,ECE,A,3,Female,Prof. S. Gupta,184,150,409,500,18,158,0,0,81.52,81.8,8.78,Eligible (>=75%),Pass,A+,18
+2025B0101008,Nikhil Bansal,AIML,B,3,Male,Prof. D. Agarwal,184,150,406,500,18,155,0,0,81.52,81.2,8.61,Eligible (>=75%),Pass,A+,19
+2025B0101081,Megha Yadav,CSE,A,3,Female,Prof. A. Verma,184,156,406,500,18,159,0,0,84.78,81.2,8.83,Eligible (>=75%),Pass,A+,19
+2025B0101077,Aditya Mishra,CSE,A,3,Male,Prof. S. Gupta,184,161,405,500,18,155,0,0,87.5,81.0,8.61,Eligible (>=75%),Pass,A+,20
+2025B0101047,Pari Agarwal,ECE,A,3,Male,Prof. P. Mishra,184,158,404,500,18,155,0,0,85.87,80.8,8.61,Eligible (>=75%),Pass,A+,21
+2025B0101106,Nikhil Nair,IT,B,3,Male,Prof. S. Gupta,184,159,400,500,18,155,0,0,86.41,80.0,8.61,Eligible (>=75%),Pass,A+,22
+2025B0101056,Vivaan Sharma,AIML,B,3,Male,Prof. P. Mishra,184,144,399,500,18,154,0,0,78.26,79.8,8.56,Eligible (>=75%),Pass,A,23
+2025B0101011,Aadhya Malhotra,ECE,A,3,Male,Prof. S. Gupta,184,147,397,500,18,155,0,0,79.89,79.4,8.61,Eligible (>=75%),Pass,A,24
+2025B0101028,Aadhya Gupta,AIML,B,3,Female,Prof. S. Gupta,184,157,396,500,18,150,0,0,85.33,79.2,8.33,Eligible (>=75%),Pass,A,25
+2025B0101012,Vivaan Nair,AIML,B,3,Male,Prof. P. Mishra,184,155,395,500,18,151,0,0,84.24,79.0,8.39,Eligible (>=75%),Pass,A,26
+2025B0101038,Megha Agarwal,IT,B,3,Male,Prof. R.K. Sharma,184,166,395,500,18,152,0,0,90.22,79.0,8.44,Eligible (>=75%),Pass,A,26
+2025B0101061,Shruti Bansal,CSE,A,3,Male,Prof. A. Verma,184,151,394,500,18,153,0,0,82.07,78.8,8.5,Eligible (>=75%),Pass,A,27
+2025B0101116,Shruti Bansal,AIML,B,3,Male,Prof. R.K. Sharma,184,158,392,500,18,152,0,0,85.87,78.4,8.44,Eligible (>=75%),Pass,A,28
+2025B0101093,Siddharth Tiwari,CSE,A,3,Female,Prof. R.K. Sharma,184,152,390,500,18,148,0,0,82.61,78.0,8.22,Eligible (>=75%),Pass,A,29
+2025B0101032,Kiara Chauhan,AIML,B,3,Male,Prof. M. Singh,184,154,388,500,18,151,0,0,83.7,77.6,8.39,Eligible (>=75%),Pass,A,30
+2025B0101021,Aarav Jain,CSE,A,3,Male,Prof. R.K. Sharma,184,166,386,500,18,148,0,0,90.22,77.2,8.22,Eligible (>=75%),Pass,A,31
+2025B0101052,Neha Mishra,AIML,B,3,Male,Prof. S. Gupta,184,154,382,500,18,146,0,0,83.7,76.4,8.11,Eligible (>=75%),Pass,A,32
+2025B0101074,Neha Nair,IT,B,3,Male,Prof. M. Singh,184,158,382,500,18,148,0,0,85.87,76.4,8.22,Eligible (>=75%),Pass,A,32
+2025B0101015,Vivaan Agarwal,ECE,A,3,Male,Prof. P. Mishra,184,133,374,500,18,145,0,0,72.28,74.8,8.06,Below Threshold (<75%),Pass,A,33
+2025B0101029,Aadhya Jain,CSE,A,3,Male,Prof. S. Gupta,184,156,374,500,18,147,0,0,84.78,74.8,8.17,Eligible (>=75%),Pass,A,33
+2025B0101046,Pooja Singh,IT,B,3,Male,Prof. A. Verma,184,156,374,500,18,144,0,0,84.78,74.8,8.0,Eligible (>=75%),Pass,A,33
+2025B0101104,Riya Sharma,AIML,B,3,Male,Prof. M. Singh,184,150,373,500,18,144,0,0,81.52,74.6,8.0,Eligible (>=75%),Pass,A,34
+2025B0101114,Ananya Singh,IT,B,3,Male,Prof. M. Singh,184,146,372,500,18,144,0,0,79.35,74.4,8.0,Eligible (>=75%),Pass,A,35
+2025B0101013,Reyansh Pandey,CSE,A,3,Male,Prof. A. Verma,184,143,371,500,18,148,0,0,77.72,74.2,8.22,Eligible (>=75%),Pass,A,36
+2025B0101073,Harsh Garg,CSE,A,3,Male,Prof. A. Verma,184,160,368,500,18,140,0,0,86.96,73.6,7.78,Eligible (>=75%),Pass,A,37
+2025B0101053,Sakshi Sharma,CSE,A,3,Female,Prof. R.K. Sharma,184,150,367,500,18,139,0,0,81.52,73.4,7.72,Eligible (>=75%),Pass,A,38
+2025B0101060,Ayaan Singh,AIML,B,3,Female,Prof. P. Mishra,184,160,367,500,18,144,0,0,86.96,73.4,8.0,Eligible (>=75%),Pass,A,38
+2025B0101017,Ishaan Singh,CSE,A,3,Male,Prof. D. Agarwal,184,161,366,500,18,140,0,0,87.5,73.2,7.78,Eligible (>=75%),Pass,A,39
+2025B0101110,Saanvi Pandey,IT,B,3,Male,Prof. S. Gupta,184,151,366,500,18,141,0,0,82.07,73.2,7.83,Eligible (>=75%),Pass,A,39
+2025B0101057,Arjun Kumar,CSE,A,3,Female,Prof. R.K. Sharma,184,154,365,500,18,142,0,0,83.7,73.0,7.89,Eligible (>=75%),Pass,A,40
+2025B0101039,Nandini Sharma,ECE,A,3,Male,Prof. P. Mishra,184,157,363,500,18,141,0,0,85.33,72.6,7.83,Eligible (>=75%),Pass,A,41
+2025B0101109,Sakshi Yadav,CSE,A,3,Male,Prof. M. Singh,184,158,360,500,18,136,0,0,85.87,72.0,7.56,Eligible (>=75%),Pass,A,42
+2025B0101120,Riya Garg,AIML,B,3,Male,Prof. M. Singh,184,162,359,500,18,138,0,0,88.04,71.8,7.67,Eligible (>=75%),Pass,A,43
+2025B0101018,Siddharth Mishra,IT,B,3,Female,Prof. M. Singh,184,155,358,500,18,141,0,0,84.24,71.6,7.83,Eligible (>=75%),Pass,A,44
+2025B0101063,Vivaan Gupta,ECE,A,3,Female,Prof. R.K. Sharma,184,158,358,500,18,140,0,0,85.87,71.6,7.78,Eligible (>=75%),Pass,A,44
+2025B0101098,Nandini Srivastava,IT,B,3,Male,Prof. R.K. Sharma,184,161,358,500,18,137,0,0,87.5,71.6,7.61,Eligible (>=75%),Pass,A,44
+2025B0101069,Nikhil Rastogi,CSE,A,3,Male,Prof. M. Singh,184,163,357,500,18,137,0,0,88.59,71.4,7.61,Eligible (>=75%),Pass,A,45
+2025B0101003,Ananya Singh,ECE,A,3,Male,Prof. A. Verma,184,151,342,500,18,129,0,0,82.07,68.4,7.17,Eligible (>=75%),Pass,B+,46
+2025B0101033,Pooja Jain,CSE,A,3,Male,Prof. D. Agarwal,184,156,342,500,18,130,0,0,84.78,68.4,7.22,Eligible (>=75%),Pass,B+,46
+2025B0101044,Pooja Sharma,AIML,B,3,Female,Prof. D. Agarwal,184,146,342,500,18,130,0,0,79.35,68.4,7.22,Eligible (>=75%),Pass,B+,46
+2025B0101064,Kavya Sharma,AIML,B,3,Male,Prof. D. Agarwal,184,158,342,500,18,134,0,0,85.87,68.4,7.44,Eligible (>=75%),Pass,B+,46
+2025B0101095,Yash Mishra,ECE,A,3,Female,Prof. R.K. Sharma,184,119,341,500,18,131,0,0,64.67,68.2,7.28,Below Threshold (<75%),Pass,B+,47
+2025B0101058,Shruti Kapoor,IT,B,3,Female,Prof. A. Verma,184,157,340,500,18,133,0,0,85.33,68.0,7.39,Eligible (>=75%),Pass,B+,48
+2025B0101062,Yash Malhotra,IT,B,3,Male,Prof. S. Gupta,184,155,340,500,18,130,0,0,84.24,68.0,7.22,Eligible (>=75%),Pass,B+,48
+2025B0101117,Megha Kumar,CSE,A,3,Male,Prof. M. Singh,184,155,340,500,18,133,0,0,84.24,68.0,7.39,Eligible (>=75%),Pass,B+,48
+2025B0101072,Sai Gupta,AIML,B,3,Female,Prof. M. Singh,184,158,337,500,18,134,0,0,85.87,67.4,7.44,Eligible (>=75%),Pass,B+,49
+2025B0101078,Pooja Rastogi,IT,B,3,Female,Prof. S. Gupta,184,154,336,500,18,130,0,0,83.7,67.2,7.22,Eligible (>=75%),Pass,B+,50
+2025B0101119,Navya Bansal,ECE,A,3,Male,Prof. M. Singh,184,142,334,500,18,130,0,0,77.17,66.8,7.22,Eligible (>=75%),Pass,B+,51
+2025B0101099,Abhishek Srivastava,ECE,A,3,Female,Prof. M. Singh,184,163,332,500,18,129,0,0,88.59,66.4,7.17,Eligible (>=75%),Pass,B+,52
+2025B0101034,Nikhil Verma,IT,B,3,Female,Prof. D. Agarwal,184,146,331,500,18,130,0,0,79.35,66.2,7.22,Eligible (>=75%),Pass,B+,53
+2025B0101097,Kabir Gupta,CSE,A,3,Male,Prof. A. Verma,184,156,331,500,18,134,0,0,84.78,66.2,7.44,Eligible (>=75%),Pass,B+,53
+2025B0101024,Megha Tiwari,AIML,B,3,Female,Prof. R.K. Sharma,184,151,330,500,18,130,0,0,82.07,66.0,7.22,Eligible (>=75%),Pass,B+,54
+2025B0101043,Vivaan Verma,ECE,A,3,Male,Prof. M. Singh,184,148,330,500,18,130,0,0,80.43,66.0,7.22,Eligible (>=75%),Pass,B+,54
+2025B0101082,Yash Saxena,IT,B,3,Male,Prof. R.K. Sharma,184,152,329,500,18,127,0,0,82.61,65.8,7.06,Eligible (>=75%),Pass,B+,55
+2025B0101091,Abhishek Kapoor,ECE,A,3,Female,Prof. A. Verma,184,147,329,500,18,126,0,0,79.89,65.8,7.0,Eligible (>=75%),Pass,B+,55
+2025B0101115,Kavya Yadav,ECE,A,3,Male,Prof. A. Verma,184,155,327,500,18,126,0,0,84.24,65.4,7.0,Eligible (>=75%),Pass,B+,56
+2025B0101076,Yash Yadav,AIML,B,3,Female,Prof. S. Gupta,184,172,322,500,18,126,0,0,93.48,64.4,7.0,Eligible (>=75%),Pass,B+,57
+2025B0101031,Pooja Singh,ECE,A,3,Female,Prof. M. Singh,184,160,320,500,18,125,0,0,86.96,64.0,6.94,Eligible (>=75%),Pass,B+,58
+2025B0101067,Kabir Srivastava,ECE,A,3,Male,Prof. D. Agarwal,184,157,320,500,18,126,0,0,85.33,64.0,7.0,Eligible (>=75%),Pass,B+,58
+2025B0101101,Megha Singh,CSE,A,3,Male,Prof. D. Agarwal,184,157,320,500,18,127,0,0,85.33,64.0,7.06,Eligible (>=75%),Pass,B+,58
+2025B0101005,Tanvi Verma,CSE,A,3,Male,Prof. M. Singh,184,115,317,500,18,122,0,0,62.5,63.4,6.78,Below Threshold (<75%),Pass,B+,59
+2025B0101020,Yash Saxena,AIML,B,3,Male,Prof. M. Singh,184,150,315,500,18,109,1,0,81.52,63.0,6.06,Eligible (>=75%),Fail,F,60
+2025B0101068,Ayaan Verma,AIML,B,3,Male,Prof. R.K. Sharma,184,154,315,500,18,119,0,0,83.7,63.0,6.61,Eligible (>=75%),Pass,B+,60
+2025B0101007,Yash Garg,ECE,A,3,Male,Prof. S. Gupta,184,159,312,500,18,126,0,0,86.41,62.4,7.0,Eligible (>=75%),Pass,B+,61
+2025B0101084,Myra Srivastava,AIML,B,3,Female,Prof. P. Mishra,184,163,312,500,18,123,0,0,88.59,62.4,6.83,Eligible (>=75%),Pass,B+,61
+2025B0101070,Riya Singh,IT,B,3,Male,Prof. R.K. Sharma,184,151,311,500,18,119,0,0,82.07,62.2,6.61,Eligible (>=75%),Pass,B+,62
+2025B0101066,Pari Sharma,IT,B,3,Male,Prof. A. Verma,184,156,310,500,18,122,0,0,84.78,62.0,6.78,Eligible (>=75%),Pass,B+,63
+2025B0101080,Sakshi Sharma,AIML,B,3,Male,Prof. D. Agarwal,184,162,309,500,18,124,0,0,88.04,61.8,6.89,Eligible (>=75%),Pass,B+,64
+2025B0101059,Navya Sharma,ECE,A,3,Female,Prof. A. Verma,184,142,308,500,18,119,0,0,77.17,61.6,6.61,Eligible (>=75%),Pass,B+,65
+2025B0101100,Diya Bansal,AIML,B,3,Male,Prof. M. Singh,184,153,308,500,18,126,0,0,83.15,61.6,7.0,Eligible (>=75%),Pass,B+,65
+2025B0101083,Kavya Saxena,ECE,A,3,Male,Prof. D. Agarwal,184,159,307,500,18,119,0,0,86.41,61.4,6.61,Eligible (>=75%),Pass,B+,66
+2025B0101054,Yash Malhotra,IT,B,3,Female,Prof. D. Agarwal,184,146,305,500,18,120,0,0,79.35,61.0,6.67,Eligible (>=75%),Pass,B+,67
+2025B0101085,Priya Verma,CSE,A,3,Male,Prof. D. Agarwal,184,114,303,500,18,119,0,0,61.96,60.6,6.61,Below Threshold (<75%),Pass,B+,68
+2025B0101113,Reyansh Singh,CSE,A,3,Female,Prof. S. Gupta,184,151,302,500,18,119,0,0,82.07,60.4,6.61,Eligible (>=75%),Pass,B+,69
+2025B0101107,Shruti Sharma,ECE,A,3,Male,Prof. A. Verma,184,162,301,500,18,119,0,0,88.04,60.2,6.61,Eligible (>=75%),Pass,B+,70
+2025B0101022,Ayaan Chauhan,IT,B,3,Male,Prof. A. Verma,184,157,299,500,18,116,0,0,85.33,59.8,6.44,Eligible (>=75%),Pass,B,71
+2025B0101048,Priya Agarwal,AIML,B,3,Male,Prof. R.K. Sharma,184,156,289,500,18,112,0,0,84.78,57.8,6.22,Eligible (>=75%),Pass,B,72
+2025B0101026,Harsh Kumar,IT,B,3,Female,Prof. D. Agarwal,184,152,288,500,18,112,0,0,82.61,57.6,6.22,Eligible (>=75%),Pass,B,73
+2025B0101049,Krishna Agarwal,CSE,A,3,Female,Prof. A. Verma,184,158,288,500,18,115,0,0,85.87,57.6,6.39,Eligible (>=75%),Pass,B,73
+2025B0101030,Saanvi Kapoor,IT,B,3,Male,Prof. R.K. Sharma,184,158,286,500,18,104,1,1,85.87,57.2,5.78,Eligible (>=75%),Fail,F,74
+2025B0101111,Shruti Garg,ECE,A,3,Female,Prof. M. Singh,184,152,283,500,18,109,0,0,82.61,56.6,6.06,Eligible (>=75%),Pass,B,75
+2025B0101041,Diya Jain,CSE,A,3,Male,Prof. R.K. Sharma,184,151,282,500,18,107,0,0,82.07,56.4,5.94,Eligible (>=75%),Pass,B,76
+2025B0101090,Shruti Mishra,IT,B,3,Female,Prof. M. Singh,184,155,280,500,18,108,0,0,84.24,56.0,6.0,Eligible (>=75%),Pass,B,77
+2025B0101035,Sai Pandey,ECE,A,3,Male,Prof. D. Agarwal,184,120,275,500,18,107,0,0,65.22,55.0,5.94,Below Threshold (<75%),Pass,B,78
+2025B0101036,Ananya Jain,AIML,B,3,Female,Prof. R.K. Sharma,184,167,274,500,18,104,0,0,90.76,54.8,5.78,Eligible (>=75%),Pass,B,79
+2025B0101037,Pranav Nair,CSE,A,3,Male,Prof. A. Verma,184,157,274,500,18,107,0,0,85.33,54.8,5.94,Eligible (>=75%),Pass,B,79
+2025B0101042,Nandini Garg,IT,B,3,Female,Prof. A. Verma,184,166,266,500,18,105,0,0,90.22,53.2,5.83,Eligible (>=75%),Pass,B,80
+2025B0101102,Nandini Yadav,IT,B,3,Female,Prof. P. Mishra,184,157,260,500,18,102,0,0,85.33,52.0,5.67,Eligible (>=75%),Pass,B,81
+2025B0101089,Sai Saxena,CSE,A,3,Male,Prof. D. Agarwal,184,154,258,500,18,108,0,0,83.7,51.6,6.0,Eligible (>=75%),Pass,B,82
+2025B0101065,Rohan Bansal,CSE,A,3,Female,Prof. A. Verma,184,117,257,500,18,103,0,0,63.59,51.4,5.72,Below Threshold (<75%),Pass,B,83
+2025B0101079,Pranav Yadav,ECE,A,3,Female,Prof. R.K. Sharma,184,159,257,500,18,106,0,0,86.41,51.4,5.89,Eligible (>=75%),Pass,B,83
+2025B0101075,Pooja Sharma,ECE,A,3,Male,Prof. S. Gupta,184,118,253,500,18,102,0,0,64.13,50.6,5.67,Below Threshold (<75%),Pass,B,84
+2025B0101004,Kabir Verma,AIML,B,3,Female,Prof. D. Agarwal,184,150,246,500,18,93,0,0,81.52,49.2,5.17,Eligible (>=75%),Pass,C,85
+2025B0101014,Aadhya Garg,IT,B,3,Male,Prof. P. Mishra,184,154,245,500,18,96,0,0,83.7,49.0,5.33,Eligible (>=75%),Pass,C,86
+2025B0101016,Rahul Malhotra,AIML,B,3,Female,Prof. S. Gupta,184,150,217,500,18,66,1,0,81.52,43.4,3.67,Eligible (>=75%),Fail,F,87
+2025B0101108,Nandini Pandey,AIML,B,3,Male,Prof. R.K. Sharma,184,155,215,500,18,67,1,0,84.24,43.0,3.72,Eligible (>=75%),Fail,F,88
+2025B0101105,Vihaan Bansal,CSE,A,3,Male,Prof. S. Gupta,184,165,212,500,18,60,1,0,89.67,42.4,3.33,Eligible (>=75%),Fail,F,89
+2025B0101010,Krishna Jain,IT,B,3,Male,Prof. R.K. Sharma,184,149,211,500,18,71,1,1,80.98,42.2,3.94,Eligible (>=75%),Fail,F,90
+2025B0101055,Shruti Jain,ECE,A,3,Female,Prof. S. Gupta,184,122,202,500,18,48,2,0,66.3,40.4,2.67,Below Threshold (<75%),Fail,F,91
+2025B0101094,Aarav Rastogi,IT,B,3,Male,Prof. D. Agarwal,184,161,190,500,18,16,4,0,87.5,38.0,0.89,Eligible (>=75%),Fail,F,92
+2025B0101025,Ayaan Pandey,CSE,A,3,Male,Prof. D. Agarwal,184,111,150,500,18,0,5,0,60.33,30.0,0.0,Below Threshold (<75%),Fail,F,93

@@ -1,0 +1,123 @@
+student_id  , student_name       , department, section, semester, gender, mentor_name
+2025B0101001, Megha Nair         , CSE       , A      ,        3, Female, Prof. A. Verma
+2025B0101002, Ayaan Jain         , IT        , B      ,        3, Male  , Prof. A. Verma
+2025B0101003, Ananya Singh       , ECE       , A      ,        3, Male  , Prof. A. Verma
+2025B0101004, Kabir Verma        , AIML      , B      ,        3, Female, Prof. D. Agarwal
+2025B0101005, Tanvi Verma        , CSE       , A      ,        3, Male  , Prof. M. Singh
+2025B0101006, Neha Pandey        , IT        , B      ,        3, Female, Prof. M. Singh
+2025B0101007, Yash Garg          , ECE       , A      ,        3, Male  , Prof. S. Gupta
+2025B0101008, Nikhil Bansal      , AIML      , B      ,        3, Male  , Prof. D. Agarwal
+2025B0101009, Aditya Kumar       , CSE       , A      ,        3, Female, Prof. M. Singh
+2025B0101010, Krishna Jain       , IT        , B      ,        3, Male  , Prof. R.K. Sharma
+2025B0101011, Aadhya Malhotra    , ECE       , A      ,        3, Male  , Prof. S. Gupta
+2025B0101012, Vivaan Nair        , AIML      , B      ,        3, Male  , Prof. P. Mishra
+2025B0101013, Reyansh Pandey     , CSE       , A      ,        3, Male  , Prof. A. Verma
+2025B0101014, Aadhya Garg        , IT        , B      ,        3, Male  , Prof. P. Mishra
+2025B0101015, Vivaan Agarwal     , ECE       , A      ,        3, Male  , Prof. P. Mishra
+2025B0101016, Rahul Malhotra     , AIML      , B      ,        3, Female, Prof. S. Gupta
+2025B0101017, Ishaan Singh       , CSE       , A      ,        3, Male  , Prof. D. Agarwal
+2025B0101018, Siddharth Mishra   , IT        , B      ,        3, Female, Prof. M. Singh
+2025B0101019, Avni Rastogi       , ECE       , A      ,        3, Female, Prof. S. Gupta
+2025B0101020, Yash Saxena        , AIML      , B      ,        3, Male  , Prof. M. Singh
+2025B0101021, Aarav Jain         , CSE       , A      ,        3, Male  , Prof. R.K. Sharma
+2025B0101022, Ayaan Chauhan      , IT        , B      ,        3, Male  , Prof. A. Verma
+2025B0101023, Shruti Sharma      , ECE       , A      ,        3, Female, Prof. S. Gupta
+2025B0101024, Megha Tiwari       , AIML      , B      ,        3, Female, Prof. R.K. Sharma
+2025B0101025, Ayaan Pandey       , CSE       , A      ,        3, Male  , Prof. D. Agarwal
+2025B0101026, Harsh Kumar        , IT        , B      ,        3, Female, Prof. D. Agarwal
+2025B0101027, Pranav Gupta       , ECE       , A      ,        3, Male  , Prof. M. Singh
+2025B0101028, Aadhya Gupta       , AIML      , B      ,        3, Female, Prof. S. Gupta
+2025B0101029, Aadhya Jain        , CSE       , A      ,        3, Male  , Prof. S. Gupta
+2025B0101030, Saanvi Kapoor      , IT        , B      ,        3, Male  , Prof. R.K. Sharma
+2025B0101031, Pooja Singh        , ECE       , A      ,        3, Female, Prof. M. Singh
+2025B0101032, Kiara Chauhan      , AIML      , B      ,        3, Male  , Prof. M. Singh
+2025B0101033, Pooja Jain         , CSE       , A      ,        3, Male  , Prof. D. Agarwal
+2025B0101034, Nikhil Verma       , IT        , B      ,        3, Female, Prof. D. Agarwal
+2025B0101035, Sai Pandey         , ECE       , A      ,        3, Male  , Prof. D. Agarwal
+2025B0101036, Ananya Jain        , AIML      , B      ,        3, Female, Prof. R.K. Sharma
+2025B0101037, Pranav Nair        , CSE       , A      ,        3, Male  , Prof. A. Verma
+2025B0101038, Megha Agarwal      , IT        , B      ,        3, Male  , Prof. R.K. Sharma
+2025B0101039, Nandini Sharma     , ECE       , A      ,        3, Male  , Prof. P. Mishra
+2025B0101040, Harsh Rastogi      , AIML      , B      ,        3, Male  , Prof. R.K. Sharma
+2025B0101041, Diya Jain          , CSE       , A      ,        3, Male  , Prof. R.K. Sharma
+2025B0101042, Nandini Garg       , IT        , B      ,        3, Female, Prof. A. Verma
+2025B0101043, Vivaan Verma       , ECE       , A      ,        3, Male  , Prof. M. Singh
+2025B0101044, Pooja Sharma       , AIML      , B      ,        3, Female, Prof. D. Agarwal
+2025B0101045, Vivaan Pandey      , CSE       , A      ,        3, Male  , Prof. D. Agarwal
+2025B0101046, Pooja Singh        , IT        , B      ,        3, Male  , Prof. A. Verma
+2025B0101047, Pari Agarwal       , ECE       , A      ,        3, Male  , Prof. P. Mishra
+2025B0101048, Priya Agarwal      , AIML      , B      ,        3, Male  , Prof. R.K. Sharma
+2025B0101049, Krishna Agarwal    , CSE       , A      ,        3, Female, Prof. A. Verma
+2025B0101050, Navya Singh        , IT        , B      ,        3, Male  , Prof. A. Verma
+2025B0101051, Riya Nair          , ECE       , A      ,        3, Female, Prof. P. Mishra
+2025B0101052, Neha Mishra        , AIML      , B      ,        3, Male  , Prof. S. Gupta
+2025B0101053, Sakshi Sharma      , CSE       , A      ,        3, Female, Prof. R.K. Sharma
+2025B0101054, Yash Malhotra      , IT        , B      ,        3, Female, Prof. D. Agarwal
+2025B0101055, Shruti Jain        , ECE       , A      ,        3, Female, Prof. S. Gupta
+2025B0101056, Vivaan Sharma      , AIML      , B      ,        3, Male  , Prof. P. Mishra
+2025B0101057, Arjun Kumar        , CSE       , A      ,        3, Female, Prof. R.K. Sharma
+2025B0101058, Shruti Kapoor      , IT        , B      ,        3, Female, Prof. A. Verma
+2025B0101059, Navya Sharma       , ECE       , A      ,        3, Female, Prof. A. Verma
+2025B0101060, Ayaan Singh        , AIML      , B      ,        3, Female, Prof. P. Mishra
+2025B0101061, Shruti Bansal      , CSE       , A      ,        3, Male  , Prof. A. Verma
+2025B0101062, Yash Malhotra      , IT        , B      ,        3, Male  , Prof. S. Gupta
+2025B0101063, Vivaan Gupta       , ECE       , A      ,        3, Female, Prof. R.K. Sharma
+2025B0101064, Kavya Sharma       , AIML      , B      ,        3, Male  , Prof. D. Agarwal
+2025B0101065, Rohan Bansal       , CSE       , A      ,        3, Female, Prof. A. Verma
+2025B0101066, Pari Sharma        , IT        , B      ,        3, Male  , Prof. A. Verma
+2025B0101067, Kabir Srivastava   , ECE       , A      ,        3, Male  , Prof. D. Agarwal
+2025B0101068, Ayaan Verma        , AIML      , B      ,        3, Male  , Prof. R.K. Sharma
+2025B0101069, Nikhil Rastogi     , CSE       , A      ,        3, Male  , Prof. M. Singh
+2025B0101070, Riya Singh         , IT        , B      ,        3, Male  , Prof. R.K. Sharma
+2025B0101071, Pari Pandey        , ECE       , A      ,        3, Female, Prof. M. Singh
+2025B0101072, Sai Gupta          , AIML      , B      ,        3, Female, Prof. M. Singh
+2025B0101073, Harsh Garg         , CSE       , A      ,        3, Male  , Prof. A. Verma
+2025B0101074, Neha Nair          , IT        , B      ,        3, Male  , Prof. M. Singh
+2025B0101075, Pooja Sharma       , ECE       , A      ,        3, Male  , Prof. S. Gupta
+2025B0101076, Yash Yadav         , AIML      , B      ,        3, Female, Prof. S. Gupta
+2025B0101077, Aditya Mishra      , CSE       , A      ,        3, Male  , Prof. S. Gupta
+2025B0101078, Pooja Rastogi      , IT        , B      ,        3, Female, Prof. S. Gupta
+2025B0101079, Pranav Yadav       , ECE       , A      ,        3, Female, Prof. R.K. Sharma
+2025B0101080, Sakshi Sharma      , AIML      , B      ,        3, Male  , Prof. D. Agarwal
+2025B0101081, Megha Yadav        , CSE       , A      ,        3, Female, Prof. A. Verma
+2025B0101082, Yash Saxena        , IT        , B      ,        3, Male  , Prof. R.K. Sharma
+2025B0101083, Kavya Saxena       , ECE       , A      ,        3, Male  , Prof. D. Agarwal
+2025B0101084, Myra Srivastava    , AIML      , B      ,        3, Female, Prof. P. Mishra
+2025B0101085, Priya Verma        , CSE       , A      ,        3, Male  , Prof. D. Agarwal
+2025B0101086, Yash Garg          , IT        , B      ,        3, Male  , Prof. D. Agarwal
+2025B0101087, Kiara Chauhan      , ECE       , A      ,        3, Male  , Prof. R.K. Sharma
+2025B0101088, Ayaan Pandey       , AIML      , B      ,        3, Female, Prof. P. Mishra
+2025B0101089, Sai Saxena         , CSE       , A      ,        3, Male  , Prof. D. Agarwal
+2025B0101090, Shruti Mishra      , IT        , B      ,        3, Female, Prof. M. Singh
+2025B0101091, Abhishek Kapoor    , ECE       , A      ,        3, Female, Prof. A. Verma
+2025B0101092, Nikhil Kumar       , AIML      , B      ,        3, Male  , Prof. D. Agarwal
+2025B0101093, Siddharth Tiwari   , CSE       , A      ,        3, Female, Prof. R.K. Sharma
+2025B0101094, Aarav Rastogi      , IT        , B      ,        3, Male  , Prof. D. Agarwal
+2025B0101095, Yash Mishra        , ECE       , A      ,        3, Female, Prof. R.K. Sharma
+2025B0101096, Myra Jain          , AIML      , B      ,        3, Female, Prof. M. Singh
+2025B0101097, Kabir Gupta        , CSE       , A      ,        3, Male  , Prof. A. Verma
+2025B0101098, Nandini Srivastava , IT        , B      ,        3, Male  , Prof. R.K. Sharma
+2025B0101099, Abhishek Srivastava, ECE       , A      ,        3, Female, Prof. M. Singh
+2025B0101100, Diya Bansal        , AIML      , B      ,        3, Male  , Prof. M. Singh
+2025B0101101, Megha Singh        , CSE       , A      ,        3, Male  , Prof. D. Agarwal
+2025B0101102, Nandini Yadav      , IT        , B      ,        3, Female, Prof. P. Mishra
+2025B0101103, Priya Nair         , ECE       , A      ,        3, Male  , Prof. S. Gupta
+2025B0101104, Riya Sharma        , AIML      , B      ,        3, Male  , Prof. M. Singh
+2025B0101105, Vihaan Bansal      , CSE       , A      ,        3, Male  , Prof. S. Gupta
+2025B0101106, Nikhil Nair        , IT        , B      ,        3, Male  , Prof. S. Gupta
+2025B0101107, Shruti Sharma      , ECE       , A      ,        3, Male  , Prof. A. Verma
+2025B0101108, Nandini Pandey     , AIML      , B      ,        3, Male  , Prof. R.K. Sharma
+2025B0101109, Sakshi Yadav       , CSE       , A      ,        3, Male  , Prof. M. Singh
+2025B0101110, Saanvi Pandey      , IT        , B      ,        3, Male  , Prof. S. Gupta
+2025B0101111, Shruti Garg        , ECE       , A      ,        3, Female, Prof. M. Singh
+2025B0101112, Kartik Yadav       , AIML      , B      ,        3, Male  , Prof. S. Gupta
+2025B0101113, Reyansh Singh      , CSE       , A      ,        3, Female, Prof. S. Gupta
+2025B0101114, Ananya Singh       , IT        , B      ,        3, Male  , Prof. M. Singh
+2025B0101115, Kavya Yadav        , ECE       , A      ,        3, Male  , Prof. A. Verma
+2025B0101116, Shruti Bansal      , AIML      , B      ,        3, Male  , Prof. R.K. Sharma
+2025B0101117, Megha Kumar        , CSE       , A      ,        3, Male  , Prof. M. Singh
+2025B0101118, Siddharth Gupta    , IT        , B      ,        3, Male  , Prof. R.K. Sharma
+2025B0101119, Navya Bansal       , ECE       , A      ,        3, Male  , Prof. M. Singh
+2025B0101120, Riya Garg          , AIML      , B      ,        3, Male  , Prof. M. Singh
+2025B0101005, Tanvi Verma        , CSE       , A      ,        3, Male  , Prof. M. Singh
+2025B0101020, Yash Saxena        , AIML      , B      ,        3, Male  , Prof. M. Singh

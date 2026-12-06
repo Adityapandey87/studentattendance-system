@@ -1,0 +1,21 @@
+student_id,student_name,department,section,semester,gender,mentor_name,total_classes_held,total_classes_attended,total_marks_obtained,total_max_marks,total_credits,total_weighted_points,backlogs,absent_exams,overall_attendance_pct,overall_percentage,sgpa,attendance_flag,result_status,overall_grade,overall_rank,manual_check_status
+2025B0101071,Pari Pandey,ECE,A,3,Female,Prof. M. Singh,184,152,468,500,18,177,0,0,82.61,93.6,9.83,Eligible (>=75%),Pass,O,1,VERIFIED_MATCH
+2025B0101088,Ayaan Pandey,AIML,B,3,Female,Prof. P. Mishra,184,151,447,500,18,170,0,0,82.07,89.4,9.44,Eligible (>=75%),Pass,A+,7,VERIFIED_MATCH
+2025B0101040,Harsh Rastogi,AIML,B,3,Male,Prof. R.K. Sharma,184,151,431,500,18,165,0,0,82.07,86.2,9.17,Eligible (>=75%),Pass,A+,13,VERIFIED_MATCH
+2025B0101002,Ayaan Jain,IT,B,3,Male,Prof. A. Verma,184,160,415,500,18,162,0,0,86.96,83.0,9.0,Eligible (>=75%),Pass,A+,17,VERIFIED_MATCH
+2025B0101106,Nikhil Nair,IT,B,3,Male,Prof. S. Gupta,184,159,400,500,18,155,0,0,86.41,80.0,8.61,Eligible (>=75%),Pass,A+,22,VERIFIED_MATCH
+2025B0101061,Shruti Bansal,CSE,A,3,Male,Prof. A. Verma,184,151,394,500,18,153,0,0,82.07,78.8,8.5,Eligible (>=75%),Pass,A,27,VERIFIED_MATCH
+2025B0101074,Neha Nair,IT,B,3,Male,Prof. M. Singh,184,158,382,500,18,148,0,0,85.87,76.4,8.22,Eligible (>=75%),Pass,A,32,VERIFIED_MATCH
+2025B0101013,Reyansh Pandey,CSE,A,3,Male,Prof. A. Verma,184,143,371,500,18,148,0,0,77.72,74.2,8.22,Eligible (>=75%),Pass,A,36,VERIFIED_MATCH
+2025B0101057,Arjun Kumar,CSE,A,3,Female,Prof. R.K. Sharma,184,154,365,500,18,142,0,0,83.7,73.0,7.89,Eligible (>=75%),Pass,A,40,VERIFIED_MATCH
+2025B0101098,Nandini Srivastava,IT,B,3,Male,Prof. R.K. Sharma,184,161,358,500,18,137,0,0,87.5,71.6,7.61,Eligible (>=75%),Pass,A,44,VERIFIED_MATCH
+2025B0101095,Yash Mishra,ECE,A,3,Female,Prof. R.K. Sharma,184,119,341,500,18,131,0,0,64.67,68.2,7.28,Below Threshold (<75%),Pass,B+,47,VERIFIED_MATCH
+2025B0101119,Navya Bansal,ECE,A,3,Male,Prof. M. Singh,184,142,334,500,18,130,0,0,77.17,66.8,7.22,Eligible (>=75%),Pass,B+,51,VERIFIED_MATCH
+2025B0101082,Yash Saxena,IT,B,3,Male,Prof. R.K. Sharma,184,152,329,500,18,127,0,0,82.61,65.8,7.06,Eligible (>=75%),Pass,B+,55,VERIFIED_MATCH
+2025B0101101,Megha Singh,CSE,A,3,Male,Prof. D. Agarwal,184,157,320,500,18,127,0,0,85.33,64.0,7.06,Eligible (>=75%),Pass,B+,58,VERIFIED_MATCH
+2025B0101070,Riya Singh,IT,B,3,Male,Prof. R.K. Sharma,184,151,311,500,18,119,0,0,82.07,62.2,6.61,Eligible (>=75%),Pass,B+,62,VERIFIED_MATCH
+2025B0101054,Yash Malhotra,IT,B,3,Female,Prof. D. Agarwal,184,146,305,500,18,120,0,0,79.35,61.0,6.67,Eligible (>=75%),Pass,B+,67,VERIFIED_MATCH
+2025B0101026,Harsh Kumar,IT,B,3,Female,Prof. D. Agarwal,184,152,288,500,18,112,0,0,82.61,57.6,6.22,Eligible (>=75%),Pass,B,73,VERIFIED_MATCH
+2025B0101035,Sai Pandey,ECE,A,3,Male,Prof. D. Agarwal,184,120,275,500,18,107,0,0,65.22,55.0,5.94,Below Threshold (<75%),Pass,B,78,VERIFIED_MATCH
+2025B0101065,Rohan Bansal,CSE,A,3,Female,Prof. A. Verma,184,117,257,500,18,103,0,0,63.59,51.4,5.72,Below Threshold (<75%),Pass,B,83,VERIFIED_MATCH
+2025B0101108,Nandini Pandey,AIML,B,3,Male,Prof. R.K. Sharma,184,155,215,500,18,67,1,0,84.24,43.0,3.72,Eligible (>=75%),Fail,F,88,VERIFIED_MATCH
